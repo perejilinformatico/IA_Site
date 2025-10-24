@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+html {
+    height: 100vh;
+    margin: 0;
+}
+body {
+    background: radial-gradient(250vh, rgb(32, 0, 24),rgb(0, 0, 0));
+    color: white;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    height: 100vh;
+}
+#div_principal {
+    background-color: rgb(65, 33, 65);
+    padding: 25px;
+    height: 5vh;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+article {
+    padding: 100px;
+    margin: 100px;
+    animation: animacion 1s ease-in-out;
+}
+* {
+    margin: 0;
+}
+footer {
+    background-color: rgb(65, 33, 65);
+    padding: 100px;
+}
+.header_nav_secciones {
+    display: flex;
+    justify-content: center;
+    display: center;
+    gap: 25px;
+}
+.header_title {
+    position: relative;
+    right: 35vh;
+}
+.nav_navegation {
+    position: relative;
+    left: 25vh;
+    display: flex;
+    gap: 5vh;
+    margin-left: 35vh;
+}
+.elements_cards {
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+}
+.card {
+    background-color: rgba(75, 1, 124, 0.253);
+    backdrop-filter: blur(25vh);
+    height: 30vh;
+    width: 200vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    transition: 
+    background-color 0.5 ease-in
+    backdrop-filter 0.5 ease-out
+    ;
+}
+.article_sponsors_conteiner {
+    margin: 50px;
+    padding: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.card:hover {
+    background-color: rgba(67, 2, 110, 0.226);
+    backdrop-filter: blur(35vh);
+    transform: scale(1.05);
+}
+.Principal_text_information {
+    padding: 55px;
+}
+@keyframes animacion {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
